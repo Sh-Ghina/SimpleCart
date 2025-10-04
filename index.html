@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ST-L2-Task4</title>
+    <link rel="stylesheet" href="./assets/style.css" />
+  </head>
+  <body>
+    <div id="overlay">
+      <div id="cart">
+      </div>
+    </div>
+    <!-- =============  Header ============ -->
+    <div class="header">
+      <img src="./assets/img/logo.svg" alt="" />
+      <input
+        type="text"
+        placeholder="Search a Product ..."
+        id="search"
+        value=""
+        onkeyup="search(this.value)"
+      />
+      <div id="cartIcon" >
+        <img src="./assets/img/cart-icon.svg" alt="" width="23px" />
+        <p id="count">0</p>
+      </div>
+    </div>
+
+    <div class="container">
+      <!-- =============  All Products ============ -->
+        <div id="all-products">
+        
+        </div>
+      </div>
+      <!-- =============== Cart ================= -->
+    </div>
+    
+    <script src="./assets/js/main.js"></script>
+  </body>
+</html>
